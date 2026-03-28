@@ -1,0 +1,153 @@
+2026-03-28 23:14:15 - INFO - 按级别统计完成: {'INFO': 3}
+2026-03-28 23:14:15 - INFO - 按级别统计完成: {'DEBUG': 1, 'INFO': 1, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:14:15 - INFO - 按级别统计完成: {}
+2026-03-28 23:14:15 - INFO - 按级别统计完成: {'UNKNOWN': 1, 'INFO': 1}
+2026-03-28 23:14:15 - INFO - 按小时统计完成: 1 个时间段
+2026-03-28 23:14:15 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:14:15 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:14:15 - INFO - 按小时统计完成: 1 个时间段
+2026-03-28 23:14:15 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:14:15 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:14:15 - INFO - 关键词提取完成: 7 个关键词
+2026-03-28 23:14:15 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:14:15 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:14:15 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:14:15 - INFO - 关键词提取完成: 9 个关键词
+2026-03-28 23:14:16 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:14:16 - INFO - 关键词提取完成: 4 个关键词
+2026-03-28 23:14:16 - INFO - 按级别统计完成: {'INFO': 2, 'WARN': 1, 'ERROR': 1}
+2026-03-28 23:14:16 - INFO - 按小时统计完成: 2 个时间段
+2026-03-28 23:14:16 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:14:16 - INFO - 全部统计分析完成
+2026-03-28 23:14:16 - INFO - 按级别统计完成: {}
+2026-03-28 23:14:16 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:14:16 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:14:16 - INFO - 全部统计分析完成
+2026-03-28 23:14:16 - INFO - 成功读取CSV文件: C:\Users\宋维\AppData\Local\Temp\tmpk91t_5sa.csv
+2026-03-28 23:14:16 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\tmpk91t_5sa.csv 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:14:16 - INFO - 成功读取JSON文件: C:\Users\宋维\AppData\Local\Temp\tmp59i2jkll.json
+2026-03-28 23:14:16 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\tmp59i2jkll.json 校验完成 - 有效: 1, 无效: 0
+2026-03-28 23:14:16 - INFO - 按级别统计完成: {'INFO': 2, 'ERROR': 1}
+2026-03-28 23:14:16 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:14:16 - INFO - 关键词提取完成: 9 个关键词
+2026-03-28 23:14:16 - INFO - 全部统计分析完成
+2026-03-28 23:14:16 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.csv
+2026-03-28 23:14:16 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.csv 校验完成 - 有效: 3, 无效: 0
+2026-03-28 23:14:16 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.json
+2026-03-28 23:14:16 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.json 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:14:17 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test_invalid.csv
+2026-03-28 23:14:17 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test_invalid.csv 校验完成 - 有效: 1, 无效: 2
+2026-03-28 23:14:17 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\empty.csv
+2026-03-28 23:14:17 - WARNING - 文件为空或读取失败: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\empty.csv
+2026-03-28 23:14:18 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\sample.csv
+2026-03-28 23:14:18 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\sample.csv 校验完成 - 有效: 7, 无效: 0
+2026-03-28 23:14:18 - INFO - 按级别统计完成: {'INFO': 3, 'DEBUG': 1, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:14:18 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:14:18 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:14:18 - INFO - 全部统计分析完成
+2026-03-28 23:14:20 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.csv
+2026-03-28 23:14:20 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.csv 校验完成 - 有效: 1, 无效: 0
+2026-03-28 23:14:20 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.json
+2026-03-28 23:14:20 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.json 校验完成 - 有效: 1, 无效: 0
+2026-03-28 23:15:33 - INFO - 按级别统计完成: {'INFO': 3}
+2026-03-28 23:15:33 - INFO - 按级别统计完成: {'DEBUG': 1, 'INFO': 1, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:15:33 - INFO - 按级别统计完成: {}
+2026-03-28 23:15:33 - INFO - 按级别统计完成: {'UNKNOWN': 1, 'INFO': 1}
+2026-03-28 23:15:33 - INFO - 按小时统计完成: 1 个时间段
+2026-03-28 23:15:33 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:15:33 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:15:33 - INFO - 按小时统计完成: 1 个时间段
+2026-03-28 23:15:33 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 7 个关键词
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 7 个关键词
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 4 个关键词
+2026-03-28 23:15:33 - INFO - 按级别统计完成: {'INFO': 2, 'WARN': 1, 'ERROR': 1}
+2026-03-28 23:15:33 - INFO - 按小时统计完成: 2 个时间段
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:33 - INFO - 全部统计分析完成
+2026-03-28 23:15:33 - INFO - 按级别统计完成: {}
+2026-03-28 23:15:33 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:15:33 - INFO - 全部统计分析完成
+2026-03-28 23:15:33 - INFO - 成功读取CSV文件: C:\Users\宋维\AppData\Local\Temp\tmpi88lb5l5.csv
+2026-03-28 23:15:33 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\tmpi88lb5l5.csv 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:15:33 - INFO - 成功读取JSON文件: C:\Users\宋维\AppData\Local\Temp\tmp7mvwujl_.json
+2026-03-28 23:15:33 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\tmp7mvwujl_.json 校验完成 - 有效: 1, 无效: 0
+2026-03-28 23:15:33 - INFO - 按级别统计完成: {'INFO': 2, 'ERROR': 1}
+2026-03-28 23:15:33 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:15:33 - INFO - 关键词提取完成: 9 个关键词
+2026-03-28 23:15:33 - INFO - 全部统计分析完成
+2026-03-28 23:15:33 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.csv
+2026-03-28 23:15:33 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.csv 校验完成 - 有效: 3, 无效: 0
+2026-03-28 23:15:33 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.json
+2026-03-28 23:15:33 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.json 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:15:34 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test_invalid.csv
+2026-03-28 23:15:34 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test_invalid.csv 校验完成 - 有效: 1, 无效: 2
+2026-03-28 23:15:34 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\empty.csv
+2026-03-28 23:15:34 - WARNING - 文件为空或读取失败: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\empty.csv
+2026-03-28 23:15:35 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\sample.csv
+2026-03-28 23:15:35 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\sample.csv 校验完成 - 有效: 7, 无效: 0
+2026-03-28 23:15:35 - INFO - 按级别统计完成: {'INFO': 3, 'DEBUG': 1, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:15:35 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:15:35 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:35 - INFO - 全部统计分析完成
+2026-03-28 23:15:36 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.csv
+2026-03-28 23:15:36 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.csv 校验完成 - 有效: 1, 无效: 0
+2026-03-28 23:15:36 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.json
+2026-03-28 23:15:36 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.json 校验完成 - 有效: 1, 无效: 0
+2026-03-28 23:15:50 - INFO - 按级别统计完成: {'INFO': 3}
+2026-03-28 23:15:50 - INFO - 按级别统计完成: {'DEBUG': 1, 'INFO': 1, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:15:50 - INFO - 按级别统计完成: {}
+2026-03-28 23:15:50 - INFO - 按级别统计完成: {'UNKNOWN': 1, 'INFO': 1}
+2026-03-28 23:15:50 - INFO - 按小时统计完成: 1 个时间段
+2026-03-28 23:15:50 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:15:50 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:15:50 - INFO - 按小时统计完成: 1 个时间段
+2026-03-28 23:15:50 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 7 个关键词
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 7 个关键词
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 4 个关键词
+2026-03-28 23:15:50 - INFO - 按级别统计完成: {'INFO': 2, 'WARN': 1, 'ERROR': 1}
+2026-03-28 23:15:50 - INFO - 按小时统计完成: 2 个时间段
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:50 - INFO - 全部统计分析完成
+2026-03-28 23:15:50 - INFO - 按级别统计完成: {}
+2026-03-28 23:15:50 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:15:50 - INFO - 全部统计分析完成
+2026-03-28 23:15:50 - INFO - 成功读取CSV文件: C:\Users\宋维\AppData\Local\Temp\tmpfrpx1fco.csv
+2026-03-28 23:15:50 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\tmpfrpx1fco.csv 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:15:50 - INFO - 成功读取JSON文件: C:\Users\宋维\AppData\Local\Temp\tmpvyzkos_2.json
+2026-03-28 23:15:50 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\tmpvyzkos_2.json 校验完成 - 有效: 1, 无效: 0
+2026-03-28 23:15:50 - INFO - 按级别统计完成: {'INFO': 2, 'ERROR': 1}
+2026-03-28 23:15:50 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:15:50 - INFO - 关键词提取完成: 9 个关键词
+2026-03-28 23:15:50 - INFO - 全部统计分析完成
+2026-03-28 23:15:50 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.csv
+2026-03-28 23:15:50 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.csv 校验完成 - 有效: 3, 无效: 0
+2026-03-28 23:15:50 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.json
+2026-03-28 23:15:50 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test.json 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:15:51 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test_invalid.csv
+2026-03-28 23:15:51 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\test_invalid.csv 校验完成 - 有效: 1, 无效: 2
+2026-03-28 23:15:51 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\empty.csv
+2026-03-28 23:15:51 - WARNING - 文件为空或读取失败: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_data\empty.csv
+2026-03-28 23:15:52 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\sample.csv
+2026-03-28 23:15:52 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\sample.csv 校验完成 - 有效: 7, 无效: 0
+2026-03-28 23:15:52 - INFO - 按级别统计完成: {'INFO': 3, 'DEBUG': 1, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:15:52 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:15:52 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:15:52 - INFO - 全部统计分析完成
+2026-03-28 23:15:53 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.csv
+2026-03-28 23:15:53 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.csv 校验完成 - 有效: 1, 无效: 0
+2026-03-28 23:15:53 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.json
+2026-03-28 23:15:53 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - glm\tests\test_input\data.json 校验完成 - 有效: 1, 无效: 0
