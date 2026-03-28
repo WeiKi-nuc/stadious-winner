@@ -1,0 +1,286 @@
+2026-03-28 23:11:19 - INFO - 按级别统计完成: {'INFO': 3, 'DEBUG': 2, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:11:19 - INFO - 按级别统计完成: {}
+2026-03-28 23:11:19 - INFO - 按级别统计完成: {'INFO': 2}
+2026-03-28 23:11:19 - INFO - 按级别统计完成: {'UNKNOWN': 1}
+2026-03-28 23:11:19 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:11:19 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:11:19 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:11:19 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:11:19 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:19 - INFO - 关键词提取完成: 7 个关键词
+2026-03-28 23:11:19 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:19 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:11:19 - INFO - 关键词提取完成: 6 个关键词
+2026-03-28 23:11:19 - INFO - 按级别统计完成: {'INFO': 3, 'DEBUG': 2, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:11:19 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:11:19 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:19 - INFO - 全部统计分析完成
+2026-03-28 23:11:19 - INFO - 按级别统计完成: {}
+2026-03-28 23:11:19 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:11:19 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:11:19 - INFO - 全部统计分析完成
+2026-03-28 23:11:27 - INFO - ============================================================
+2026-03-28 23:11:27 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:27 - INFO - ============================================================
+2026-03-28 23:11:27 - INFO - 目录检查完成
+2026-03-28 23:11:27 - WARNING - 输入目录为空
+2026-03-28 23:11:30 - INFO - ============================================================
+2026-03-28 23:11:30 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:30 - INFO - ============================================================
+2026-03-28 23:11:30 - INFO - 目录检查完成
+2026-03-28 23:11:30 - INFO - 开始处理文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_valid_0\input\test.csv
+2026-03-28 23:11:30 - INFO - 成功读取CSV文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_valid_0\input\test.csv
+2026-03-28 23:11:30 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_valid_0\input\test.csv 校验完成 - 有效: 3, 无效: 0
+2026-03-28 23:11:30 - INFO - 全部文件处理完成 - 有效: 3, 无效: 0
+2026-03-28 23:11:30 - INFO - 按级别统计完成: {'INFO': 1, 'DEBUG': 1, 'ERROR': 1}
+2026-03-28 23:11:30 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:11:30 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:30 - INFO - 全部统计分析完成
+2026-03-28 23:11:30 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_valid_0\output\analysis_report.md
+2026-03-28 23:11:30 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_valid_0\output\summary_stats.json
+2026-03-28 23:11:30 - INFO - ============================================================
+2026-03-28 23:11:30 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:30 - INFO - ============================================================
+2026-03-28 23:11:31 - INFO - ============================================================
+2026-03-28 23:11:31 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:31 - INFO - ============================================================
+2026-03-28 23:11:31 - INFO - 目录检查完成
+2026-03-28 23:11:31 - INFO - 开始处理文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_invali0\input\test.csv
+2026-03-28 23:11:31 - INFO - 成功读取CSV文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_invali0\input\test.csv
+2026-03-28 23:11:31 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_invali0\input\test.csv 校验完成 - 有效: 1, 无效: 3
+2026-03-28 23:11:31 - INFO - 全部文件处理完成 - 有效: 1, 无效: 3
+2026-03-28 23:11:31 - INFO - 按级别统计完成: {'INFO': 1}
+2026-03-28 23:11:31 - INFO - 按小时统计完成: 1 个时间段
+2026-03-28 23:11:31 - INFO - 关键词提取完成: 3 个关键词
+2026-03-28 23:11:31 - INFO - 全部统计分析完成
+2026-03-28 23:11:31 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_invali0\output\analysis_report.md
+2026-03-28 23:11:31 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_invali0\output\summary_stats.json
+2026-03-28 23:11:31 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_invali0\output\invalid_records.json
+2026-03-28 23:11:31 - INFO - ============================================================
+2026-03-28 23:11:31 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:31 - INFO - ============================================================
+2026-03-28 23:11:31 - INFO - ============================================================
+2026-03-28 23:11:31 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:31 - INFO - ============================================================
+2026-03-28 23:11:31 - INFO - 目录检查完成
+2026-03-28 23:11:31 - INFO - 开始处理文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_json_f0\input\test.json
+2026-03-28 23:11:31 - INFO - 成功读取JSON文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_json_f0\input\test.json
+2026-03-28 23:11:31 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_json_f0\input\test.json 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:11:31 - INFO - 全部文件处理完成 - 有效: 2, 无效: 0
+2026-03-28 23:11:31 - INFO - 按级别统计完成: {'INFO': 1, 'WARN': 1}
+2026-03-28 23:11:31 - INFO - 按小时统计完成: 2 个时间段
+2026-03-28 23:11:31 - INFO - 关键词提取完成: 1 个关键词
+2026-03-28 23:11:31 - INFO - 全部统计分析完成
+2026-03-28 23:11:31 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_json_f0\output\analysis_report.md
+2026-03-28 23:11:31 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-0\test_full_workflow_with_json_f0\output\summary_stats.json
+2026-03-28 23:11:31 - INFO - ============================================================
+2026-03-28 23:11:31 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:31 - INFO - ============================================================
+2026-03-28 23:11:40 - INFO - 成功读取CSV文件: C:\Users\宋维\AppData\Local\Temp\tmpnkt7te7c.csv
+2026-03-28 23:11:40 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\tmpnkt7te7c.csv 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:11:40 - INFO - 成功读取CSV文件: C:\Users\宋维\AppData\Local\Temp\tmprxdgem_q.csv
+2026-03-28 23:11:40 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\tmprxdgem_q.csv 校验完成 - 有效: 1, 无效: 2
+2026-03-28 23:11:40 - INFO - 成功读取JSON文件: C:\Users\宋维\AppData\Local\Temp\tmpsq19pcjo.json
+2026-03-28 23:11:40 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\tmpsq19pcjo.json 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:11:41 - INFO - 按级别统计完成: {'INFO': 2, 'DEBUG': 1}
+2026-03-28 23:11:41 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:11:41 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:41 - INFO - 全部统计分析完成
+2026-03-28 23:11:41 - INFO - 按级别统计完成: {}
+2026-03-28 23:11:41 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:11:41 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:11:41 - INFO - 全部统计分析完成
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 目录检查完成
+2026-03-28 23:11:41 - INFO - 跳过不支持的文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\legacy.dat
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv
+2026-03-28 23:11:41 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv 校验完成 - 有效: 15, 无效: 0
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json
+2026-03-28 23:11:41 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv
+2026-03-28 23:11:41 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json
+2026-03-28 23:11:41 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:11:41 - INFO - 全部文件处理完成 - 有效: 25, 无效: 10
+2026-03-28 23:11:41 - INFO - 按级别统计完成: {'INFO': 12, 'DEBUG': 5, 'WARN': 4, 'ERROR': 3, 'FATAL': 1}
+2026-03-28 23:11:41 - INFO - 按小时统计完成: 9 个时间段
+2026-03-28 23:11:41 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:41 - INFO - 全部统计分析完成
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\analysis_report.md
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\summary_stats.json
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\invalid_records.json
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 目录检查完成
+2026-03-28 23:11:41 - INFO - 跳过不支持的文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\legacy.dat
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv
+2026-03-28 23:11:41 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv 校验完成 - 有效: 15, 无效: 0
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json
+2026-03-28 23:11:41 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv
+2026-03-28 23:11:41 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json
+2026-03-28 23:11:41 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:11:41 - INFO - 全部文件处理完成 - 有效: 25, 无效: 10
+2026-03-28 23:11:41 - INFO - 按级别统计完成: {'INFO': 12, 'DEBUG': 5, 'WARN': 4, 'ERROR': 3, 'FATAL': 1}
+2026-03-28 23:11:41 - INFO - 按小时统计完成: 9 个时间段
+2026-03-28 23:11:41 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:41 - INFO - 全部统计分析完成
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\analysis_report.md
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\summary_stats.json
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\invalid_records.json
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 目录检查完成
+2026-03-28 23:11:41 - INFO - 跳过不支持的文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\legacy.dat
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv
+2026-03-28 23:11:41 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv 校验完成 - 有效: 15, 无效: 0
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json
+2026-03-28 23:11:41 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv
+2026-03-28 23:11:41 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json
+2026-03-28 23:11:41 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:11:41 - INFO - 全部文件处理完成 - 有效: 25, 无效: 10
+2026-03-28 23:11:41 - INFO - 按级别统计完成: {'INFO': 12, 'DEBUG': 5, 'WARN': 4, 'ERROR': 3, 'FATAL': 1}
+2026-03-28 23:11:41 - INFO - 按小时统计完成: 9 个时间段
+2026-03-28 23:11:41 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:41 - INFO - 全部统计分析完成
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\analysis_report.md
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\summary_stats.json
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\invalid_records.json
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 按级别统计完成: {'INFO': 1, 'ERROR': 1}
+2026-03-28 23:11:41 - INFO - 按小时统计完成: 2 个时间段
+2026-03-28 23:11:41 - INFO - 关键词提取完成: 1 个关键词
+2026-03-28 23:11:41 - INFO - 全部统计分析完成
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 目录检查完成
+2026-03-28 23:11:41 - INFO - 跳过不支持的文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\legacy.dat
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv
+2026-03-28 23:11:41 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.csv 校验完成 - 有效: 15, 无效: 0
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json
+2026-03-28 23:11:41 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\log_data.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv
+2026-03-28 23:11:41 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.csv 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:11:41 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json
+2026-03-28 23:11:41 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json
+2026-03-28 23:11:41 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\data\input\test_data.json 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:11:41 - INFO - 全部文件处理完成 - 有效: 25, 无效: 10
+2026-03-28 23:11:41 - INFO - 按级别统计完成: {'INFO': 12, 'DEBUG': 5, 'WARN': 4, 'ERROR': 3, 'FATAL': 1}
+2026-03-28 23:11:41 - INFO - 按小时统计完成: 9 个时间段
+2026-03-28 23:11:41 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:41 - INFO - 全部统计分析完成
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\analysis_report.md
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\summary_stats.json
+2026-03-28 23:11:41 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - kimi\build\dist\invalid_records.json
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:41 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:41 - INFO - ============================================================
+2026-03-28 23:11:51 - INFO - 按级别统计完成: {'INFO': 3, 'DEBUG': 2, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:11:51 - INFO - 按级别统计完成: {}
+2026-03-28 23:11:51 - INFO - 按级别统计完成: {'INFO': 2}
+2026-03-28 23:11:51 - INFO - 按级别统计完成: {'UNKNOWN': 1}
+2026-03-28 23:11:51 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:11:51 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:11:51 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:11:51 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:11:51 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:51 - INFO - 关键词提取完成: 7 个关键词
+2026-03-28 23:11:51 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:51 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:11:51 - INFO - 关键词提取完成: 6 个关键词
+2026-03-28 23:11:51 - INFO - 按级别统计完成: {'INFO': 3, 'DEBUG': 2, 'WARN': 1, 'ERROR': 1, 'FATAL': 1}
+2026-03-28 23:11:51 - INFO - 按小时统计完成: 4 个时间段
+2026-03-28 23:11:51 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:51 - INFO - 全部统计分析完成
+2026-03-28 23:11:51 - INFO - 按级别统计完成: {}
+2026-03-28 23:11:51 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:11:51 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:11:51 - INFO - 全部统计分析完成
+2026-03-28 23:11:51 - INFO - ============================================================
+2026-03-28 23:11:51 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:51 - INFO - ============================================================
+2026-03-28 23:11:51 - INFO - 目录检查完成
+2026-03-28 23:11:51 - WARNING - 输入目录为空
+2026-03-28 23:11:54 - INFO - ============================================================
+2026-03-28 23:11:54 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:54 - INFO - ============================================================
+2026-03-28 23:11:54 - INFO - 目录检查完成
+2026-03-28 23:11:54 - INFO - 开始处理文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_valid_0\input\test.csv
+2026-03-28 23:11:54 - INFO - 成功读取CSV文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_valid_0\input\test.csv
+2026-03-28 23:11:54 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_valid_0\input\test.csv 校验完成 - 有效: 3, 无效: 0
+2026-03-28 23:11:54 - INFO - 全部文件处理完成 - 有效: 3, 无效: 0
+2026-03-28 23:11:54 - INFO - 按级别统计完成: {'INFO': 1, 'DEBUG': 1, 'ERROR': 1}
+2026-03-28 23:11:54 - INFO - 按小时统计完成: 3 个时间段
+2026-03-28 23:11:54 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:11:54 - INFO - 全部统计分析完成
+2026-03-28 23:11:54 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_valid_0\output\analysis_report.md
+2026-03-28 23:11:54 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_valid_0\output\summary_stats.json
+2026-03-28 23:11:54 - INFO - ============================================================
+2026-03-28 23:11:54 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:54 - INFO - ============================================================
+2026-03-28 23:11:54 - INFO - ============================================================
+2026-03-28 23:11:54 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:54 - INFO - ============================================================
+2026-03-28 23:11:54 - INFO - 目录检查完成
+2026-03-28 23:11:54 - INFO - 开始处理文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_invali0\input\test.csv
+2026-03-28 23:11:54 - INFO - 成功读取CSV文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_invali0\input\test.csv
+2026-03-28 23:11:54 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_invali0\input\test.csv 校验完成 - 有效: 1, 无效: 3
+2026-03-28 23:11:54 - INFO - 全部文件处理完成 - 有效: 1, 无效: 3
+2026-03-28 23:11:54 - INFO - 按级别统计完成: {'INFO': 1}
+2026-03-28 23:11:54 - INFO - 按小时统计完成: 1 个时间段
+2026-03-28 23:11:54 - INFO - 关键词提取完成: 3 个关键词
+2026-03-28 23:11:54 - INFO - 全部统计分析完成
+2026-03-28 23:11:54 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_invali0\output\analysis_report.md
+2026-03-28 23:11:54 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_invali0\output\summary_stats.json
+2026-03-28 23:11:54 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_invali0\output\invalid_records.json
+2026-03-28 23:11:54 - INFO - ============================================================
+2026-03-28 23:11:54 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:54 - INFO - ============================================================
+2026-03-28 23:11:55 - INFO - ============================================================
+2026-03-28 23:11:55 - INFO - 日志数据处理工具启动
+2026-03-28 23:11:55 - INFO - ============================================================
+2026-03-28 23:11:55 - INFO - 目录检查完成
+2026-03-28 23:11:55 - INFO - 开始处理文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_json_f0\input\test.json
+2026-03-28 23:11:55 - INFO - 成功读取JSON文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_json_f0\input\test.json
+2026-03-28 23:11:55 - INFO - 文件 C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_json_f0\input\test.json 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:11:55 - INFO - 全部文件处理完成 - 有效: 2, 无效: 0
+2026-03-28 23:11:55 - INFO - 按级别统计完成: {'INFO': 1, 'WARN': 1}
+2026-03-28 23:11:55 - INFO - 按小时统计完成: 2 个时间段
+2026-03-28 23:11:55 - INFO - 关键词提取完成: 1 个关键词
+2026-03-28 23:11:55 - INFO - 全部统计分析完成
+2026-03-28 23:11:55 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_json_f0\output\analysis_report.md
+2026-03-28 23:11:55 - INFO - 成功写入文件: C:\Users\宋维\AppData\Local\Temp\pytest-of-宋维\pytest-1\test_full_workflow_with_json_f0\output\summary_stats.json
+2026-03-28 23:11:55 - INFO - ============================================================
+2026-03-28 23:11:55 - INFO - 日志数据处理工具结束
+2026-03-28 23:11:55 - INFO - ============================================================
