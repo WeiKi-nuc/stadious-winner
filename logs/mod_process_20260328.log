@@ -1,0 +1,201 @@
+2026-03-28 23:05:57 - INFO - 按级别统计完成: {'INFO': 5, 'DEBUG': 2, 'WARN': 2, 'ERROR': 2, 'FATAL': 1}
+2026-03-28 23:05:57 - INFO - 按级别统计完成: {}
+2026-03-28 23:05:57 - INFO - 按小时统计完成: 8 个时间段
+2026-03-28 23:05:57 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:05:57 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:05:57 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:05:57 - INFO - 关键词提取完成: 8 个关键词
+2026-03-28 23:05:57 - INFO - 关键词提取完成: 5 个关键词
+2026-03-28 23:05:57 - INFO - 关键词提取完成: 3 个关键词
+2026-03-28 23:05:57 - INFO - 按级别统计完成: {'INFO': 5, 'DEBUG': 2, 'WARN': 2, 'ERROR': 2, 'FATAL': 1}
+2026-03-28 23:05:57 - INFO - 按小时统计完成: 8 个时间段
+2026-03-28 23:05:57 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:05:57 - INFO - 全部统计分析完成
+2026-03-28 23:05:57 - INFO - 按级别统计完成: {}
+2026-03-28 23:05:57 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:05:57 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:05:57 - INFO - 全部统计分析完成
+2026-03-28 23:05:57 - INFO - ============================================================
+2026-03-28 23:05:57 - INFO - 日志数据处理工具启动
+2026-03-28 23:05:57 - INFO - ============================================================
+2026-03-28 23:05:57 - INFO - 目录检查完成
+2026-03-28 23:05:57 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:05:57 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:05:57 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv 校验完成 - 有效: 13, 无效: 4
+2026-03-28 23:05:57 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:05:57 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:05:57 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:05:57 - INFO - 跳过不支持的文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\legacy.dat
+2026-03-28 23:05:57 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:05:57 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:05:57 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv 校验完成 - 有效: 15, 无效: 0
+2026-03-28 23:05:57 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:05:57 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:05:57 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:05:57 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:05:57 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:05:57 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:05:57 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:05:57 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:05:57 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:05:57 - INFO - 全部文件处理完成 - 有效: 48, 无效: 14
+2026-03-28 23:05:57 - INFO - 按级别统计完成: {'INFO': 23, 'DEBUG': 9, 'WARN': 8, 'ERROR': 6, 'FATAL': 2}
+2026-03-28 23:05:57 - INFO - 按小时统计完成: 9 个时间段
+2026-03-28 23:05:57 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:05:57 - INFO - 全部统计分析完成
+2026-03-28 23:05:57 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\analysis_report.md
+2026-03-28 23:05:57 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\summary_stats.json
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\invalid_records.json
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 日志数据处理工具结束
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 日志数据处理工具启动
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 目录检查完成
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:05:58 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv 校验完成 - 有效: 13, 无效: 4
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:05:58 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:05:58 - INFO - 跳过不支持的文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\legacy.dat
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:05:58 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv 校验完成 - 有效: 15, 无效: 0
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:05:58 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:05:58 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:05:58 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:05:58 - INFO - 全部文件处理完成 - 有效: 48, 无效: 14
+2026-03-28 23:05:58 - INFO - 按级别统计完成: {'INFO': 23, 'DEBUG': 9, 'WARN': 8, 'ERROR': 6, 'FATAL': 2}
+2026-03-28 23:05:58 - INFO - 按小时统计完成: 9 个时间段
+2026-03-28 23:05:58 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:05:58 - INFO - 全部统计分析完成
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\analysis_report.md
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\summary_stats.json
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\invalid_records.json
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 日志数据处理工具结束
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 日志数据处理工具启动
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 目录检查完成
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:05:58 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv 校验完成 - 有效: 13, 无效: 4
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:05:58 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:05:58 - INFO - 跳过不支持的文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\legacy.dat
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:05:58 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv 校验完成 - 有效: 15, 无效: 0
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:05:58 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:05:58 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:05:58 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:05:58 - INFO - 全部文件处理完成 - 有效: 48, 无效: 14
+2026-03-28 23:05:58 - INFO - 按级别统计完成: {'INFO': 23, 'DEBUG': 9, 'WARN': 8, 'ERROR': 6, 'FATAL': 2}
+2026-03-28 23:05:58 - INFO - 按小时统计完成: 9 个时间段
+2026-03-28 23:05:58 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:05:58 - INFO - 全部统计分析完成
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\analysis_report.md
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\summary_stats.json
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\invalid_records.json
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 日志数据处理工具结束
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 日志数据处理工具启动
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 目录检查完成
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:05:58 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv 校验完成 - 有效: 13, 无效: 4
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:05:58 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:05:58 - INFO - 跳过不支持的文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\legacy.dat
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:05:58 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv 校验完成 - 有效: 15, 无效: 0
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:05:58 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:05:58 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:05:58 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:05:58 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:05:58 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:05:58 - INFO - 全部文件处理完成 - 有效: 48, 无效: 14
+2026-03-28 23:05:58 - INFO - 按级别统计完成: {'INFO': 23, 'DEBUG': 9, 'WARN': 8, 'ERROR': 6, 'FATAL': 2}
+2026-03-28 23:05:58 - INFO - 按小时统计完成: 9 个时间段
+2026-03-28 23:05:58 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:05:58 - INFO - 全部统计分析完成
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\analysis_report.md
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\summary_stats.json
+2026-03-28 23:05:58 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\invalid_records.json
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 日志数据处理工具结束
+2026-03-28 23:05:58 - INFO - ============================================================
+2026-03-28 23:05:58 - INFO - 目录检查完成
+2026-03-28 23:06:27 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\temp_test_logs.csv
+2026-03-28 23:06:27 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\temp_test_logs.csv 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:06:27 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\temp_test_logs.json
+2026-03-28 23:06:27 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\temp_test_logs.json 校验完成 - 有效: 2, 无效: 0
+2026-03-28 23:06:27 - INFO - 按级别统计完成: {'INFO': 1, 'DEBUG': 1, 'WARN': 1}
+2026-03-28 23:06:27 - INFO - 按小时统计完成: 2 个时间段
+2026-03-28 23:06:27 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:06:27 - INFO - 全部统计分析完成
+2026-03-28 23:06:27 - INFO - 按级别统计完成: {}
+2026-03-28 23:06:27 - INFO - 按小时统计完成: 0 个时间段
+2026-03-28 23:06:27 - INFO - 关键词提取完成: 0 个关键词
+2026-03-28 23:06:27 - INFO - 全部统计分析完成
+2026-03-28 23:06:27 - INFO - ============================================================
+2026-03-28 23:06:27 - INFO - 日志数据处理工具启动
+2026-03-28 23:06:27 - INFO - ============================================================
+2026-03-28 23:06:27 - INFO - 目录检查完成
+2026-03-28 23:06:27 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:06:27 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv
+2026-03-28 23:06:27 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.csv 校验完成 - 有效: 13, 无效: 4
+2026-03-28 23:06:27 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:06:27 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json
+2026-03-28 23:06:27 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\api_test_logs.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:06:27 - INFO - 跳过不支持的文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\legacy.dat
+2026-03-28 23:06:27 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:06:27 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv
+2026-03-28 23:06:27 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.csv 校验完成 - 有效: 15, 无效: 0
+2026-03-28 23:06:27 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:06:27 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json
+2026-03-28 23:06:27 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\log_data.json 校验完成 - 有效: 10, 无效: 0
+2026-03-28 23:06:27 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:06:27 - INFO - 成功读取CSV文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv
+2026-03-28 23:06:27 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.csv 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:06:27 - INFO - 开始处理文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:06:27 - INFO - 成功读取JSON文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json
+2026-03-28 23:06:27 - INFO - 文件 E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\data\input\test_data.json 校验完成 - 有效: 0, 无效: 5
+2026-03-28 23:06:27 - INFO - 全部文件处理完成 - 有效: 48, 无效: 14
+2026-03-28 23:06:27 - INFO - 按级别统计完成: {'INFO': 23, 'DEBUG': 9, 'WARN': 8, 'ERROR': 6, 'FATAL': 2}
+2026-03-28 23:06:27 - INFO - 按小时统计完成: 9 个时间段
+2026-03-28 23:06:27 - INFO - 关键词提取完成: 10 个关键词
+2026-03-28 23:06:27 - INFO - 全部统计分析完成
+2026-03-28 23:06:27 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\analysis_report.md
+2026-03-28 23:06:27 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\summary_stats.json
+2026-03-28 23:06:27 - INFO - 成功写入文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\invalid_records.json
+2026-03-28 23:06:27 - INFO - ============================================================
+2026-03-28 23:06:27 - INFO - 日志数据处理工具结束
+2026-03-28 23:06:27 - INFO - ============================================================
+2026-03-28 23:06:27 - INFO - 成功读取legacy文件: E:\h好玩的小项目\tre项目\studious-winner\stadious-winner - seed\build\dist\analysis_report.md
