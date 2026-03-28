@@ -1,63 +1,63 @@
 {
-    "total_records": 25,
+    "total_records": 48,
     "level_stats": {
-        "INFO": 12,
-        "DEBUG": 5,
-        "WARN": 4,
-        "ERROR": 3,
-        "FATAL": 1
+        "INFO": 23,
+        "DEBUG": 9,
+        "WARN": 8,
+        "ERROR": 6,
+        "FATAL": 2
     },
     "hourly_stats": {
-        "08:00-09:00": 5,
-        "09:00-10:00": 4,
-        "10:00-11:00": 4,
-        "11:00-12:00": 2,
-        "12:00-13:00": 2,
-        "13:00-14:00": 2,
-        "14:00-15:00": 3,
-        "15:00-16:00": 2,
-        "16:00-17:00": 1
+        "08:00-09:00": 9,
+        "09:00-10:00": 8,
+        "10:00-11:00": 8,
+        "11:00-12:00": 4,
+        "12:00-13:00": 4,
+        "13:00-14:00": 4,
+        "14:00-15:00": 6,
+        "15:00-16:00": 3,
+        "16:00-17:00": 2
     },
     "top_keywords": [
         {
             "keyword": "完成",
-            "count": 7
-        },
-        {
-            "keyword": "系统",
-            "count": 5
-        },
-        {
-            "keyword": "数据",
-            "count": 5
+            "count": 12
         },
         {
             "keyword": "成功",
-            "count": 4
+            "count": 9
         },
         {
-            "keyword": "文件",
-            "count": 4
+            "keyword": "系统",
+            "count": 9
         },
         {
             "keyword": "用户",
-            "count": 4
+            "count": 8
+        },
+        {
+            "keyword": "数据",
+            "count": 8
         },
         {
             "keyword": "时间",
-            "count": 4
+            "count": 7
         },
         {
-            "keyword": "配置",
-            "count": 3
-        },
-        {
-            "keyword": "执行",
-            "count": 3
+            "keyword": "文件",
+            "count": 7
         },
         {
             "keyword": "超过",
-            "count": 3
+            "count": 6
+        },
+        {
+            "keyword": "服务",
+            "count": 5
+        },
+        {
+            "keyword": "正常",
+            "count": 5
         }
     ]
 }

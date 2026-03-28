@@ -1,5 +1,49 @@
 [
     {
+        "line": 13,
+        "original": {
+            "timestamp": "2024-03-20T15:30:00",
+            "level": "INVALID",
+            "content": "无效级别测试"
+        },
+        "errors": [
+            "无效的日志级别: INVALID"
+        ]
+    },
+    {
+        "line": 15,
+        "original": {
+            "timestamp": "invalid_timestamp",
+            "level": "INFO",
+            "content": "无效时间戳测试"
+        },
+        "errors": [
+            "无法解析时间戳格式: invalid_timestamp"
+        ]
+    },
+    {
+        "line": 16,
+        "original": {
+            "timestamp": "2024-03-20T17:00:00",
+            "level": "",
+            "content": "空级别测试"
+        },
+        "errors": [
+            "日志级别为空"
+        ]
+    },
+    {
+        "line": 17,
+        "original": {
+            "timestamp": "2024-03-20T17:30:00",
+            "level": "INFO",
+            "content": ""
+        },
+        "errors": [
+            "日志内容为空"
+        ]
+    },
+    {
         "line": 1,
         "original": {
             "id": "1",
