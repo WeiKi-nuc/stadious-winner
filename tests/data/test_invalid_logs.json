@@ -1,0 +1,42 @@
+{
+  "data": [
+    {
+      "timestamp": "2024-03-18T08:00:00",
+      "level": "INFO",
+      "content": "有效记录1"
+    },
+    {
+      "timestamp": "invalid_timestamp",
+      "level": "INFO",
+      "content": "无效时间戳"
+    },
+    {
+      "timestamp": "2024-03-18T09:00:00",
+      "level": "UNKNOWN",
+      "content": "无效日志级别"
+    },
+    {
+      "timestamp": "2024-03-18T10:00:00",
+      "level": "ERROR",
+      "content": ""
+    },
+    {
+      "level": "INFO",
+      "content": "缺少时间戳字段"
+    },
+    {
+      "timestamp": "2024-03-18T11:00:00",
+      "content": "缺少级别字段"
+    },
+    {
+      "timestamp": "2024-03-18T12:00:00",
+      "level": "WARN",
+      "content": "有效记录2"
+    },
+    {
+      "timestamp": "2024/03/18 13:00:00",
+      "level": "INFO",
+      "content": "另一种有效时间格式"
+    }
+  ]
+}
