@@ -100,6 +100,17 @@ class FileUtils:
         except Exception as e:
             logger.error(f"读取legacy文件失败 {str_file_path}: {e}")
             return None
+    
+    @staticmethod
+    def read_file_content(str_file_path):
+        """读取文件内容"""
+        try:
+            with open(str_file_path, 'r', encoding='utf-8') as f:
+                str_content = f.read()
+            return str_content
+        except Exception as e:
+            logger.error(f"读取文件失败 {str_file_path}: {e}")
+            return None
 
 
 class DataUtils:
